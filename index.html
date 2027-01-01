@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f6fc"><title>НСиГО · Тренажёр</title>
+<style>
+:root{--ink:#17203a;--sub:#5e6983;--line:#e1e5ef;--accent:#4146ce;--soft:#ececff;--bg:#f5f6fc;--green:#107454;--bad:#b73241;--paper:#fff;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}html{font:16px/1.45 var(--sans);color:var(--ink);background:var(--bg);-webkit-text-size-adjust:100%}body{margin:0}button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:transparent;padding:0;touch-action:manipulation;transition:background .15s,transform .15s,border-color .15s}button:active:not(:disabled){transform:translateY(1px)}button:focus-visible,input:focus-visible{outline:3px solid #8388ff;outline-offset:3px}button:disabled{cursor:default}svg{width:21px;height:21px;flex-shrink:0;vertical-align:middle}b,strong,h1,h2,h3{font-weight:700}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,4.3vw,34px);line-height:1.16;letter-spacing:-.9px}h2{font-size:21px;line-height:1.28;letter-spacing:-.45px}h3{font-size:16px;line-height:1.35}small,.sub{color:var(--sub);font-size:14px}.sub{line-height:1.55}.mono{font-variant-numeric:tabular-nums}main{max-width:920px;margin:auto;padding:calc(22px + env(safe-area-inset-top)) 26px calc(42px + env(safe-area-inset-bottom))}main.narrow{max-width:748px}.row,nav,.btn,.brand,.icon,.opt,.tag,.tile,.next,.stat,.topic,.note,.mode{display:flex;align-items:center;gap:12px}.row,nav,.stat{justify-content:space-between}nav{margin-bottom:26px}.brand{font-size:20px;letter-spacing:-.5px;font-weight:800;gap:9px}.logo{background:var(--accent);border-radius:11px;width:37px;height:37px;display:grid;place-items:center;color:white}.logo svg{width:25px;height:25px}.btn,.next{justify-content:center;padding:11px 16px;line-height:1.3;border-radius:13px;font-weight:600;min-height:44px;background:white;border:1px solid var(--line);font-size:15px;gap:8px}.btn svg{width:18px}.btn.solid,.next{background:var(--accent);border-color:transparent;color:white}.btn.ghost{color:var(--sub);background:none;border:0;padding:7px}.btn.tint{color:var(--accent);background:var(--soft);border:0}.hero{background:#3239bd;position:relative;overflow:hidden;padding:27px 28px;border-radius:24px;color:#fff;isolation:isolate;background:radial-gradient(ellipse at 87% 90%,#6053eb,transparent 58%),linear-gradient(125deg,#2c309e,#424de3)}.hero h2{font-size:clamp(27px,4vw,36px);letter-spacing:-1px;margin:9px 0 7px}.hero p{color:#e6e9ff;font-size:15px;margin-bottom:22px}.hero .btn{color:#2e35b4;border:0;gap:15px;min-height:46px;padding:12px 19px}.hero .art{position:absolute;right:0;top:0;width:46%;height:100%;z-index:-1}.tag{display:inline-flex;font-size:11px;letter-spacing:1.4px;font-weight:700;gap:8px;text-transform:uppercase}.tag:before{content:"";width:7px;height:7px;background:#a0f1d8;border-radius:100%}.heading{margin:0 0 19px}.heading p{margin-top:7px}.grid,.tiles,.twocol{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.tiles{grid-template-columns:repeat(3,minmax(0,1fr));margin:14px 0 28px}.tile,.topic,.paper,.opt,.stat,.mode,.answer{background:white;border:1px solid var(--line);border-radius:17px;padding:16px;text-align:left}.tile,.topic,.mode{width:100%;font-size:15px;font-weight:650;line-height:1.3}.tile small,.topic small,.mode small{display:block;font-weight:400;margin-top:4px;font-size:13px}.icon{width:42px;height:42px;background:var(--soft);color:var(--accent);justify-content:center;border-radius:13px;flex-shrink:0}.teal{background:#dff6f1;color:#147967}.amber{background:#fff1df;color:#a35b09}.section{margin:27px 0 14px;align-items:center}.search{display:flex;align-items:center;background:white;border:1px solid var(--line);border-radius:12px;padding:9px 12px;color:var(--sub);gap:8px}.search input{padding:0;max-width:168px;background:none;border:0;min-width:0;font-size:15px}.search svg{width:17px;height:17px}.topic{padding:14px;min-height:83px;gap:12px}.topic .number{align-self:center;font-size:14px;color:var(--accent);border-radius:12px;background:#f1f2fe;width:37px;height:39px;display:grid;place-items:center;flex-shrink:0;font-variant-numeric:tabular-nums}.end{margin-left:auto;color:#99a3ba;flex-shrink:0}.topic[hidden]{display:none}.resume{border:1px solid #cbcffa;border-radius:16px;background:#ebedff;padding:13px 15px;margin-bottom:14px}.resume small{display:block}.resume .btn{font-size:14px;min-height:40px;padding:9px 14px}.note{font-size:14px;align-items:flex-start;color:var(--sub);margin:18px 0}.paper{padding:22px;border-radius:19px;margin:12px 0}.eyebrow{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.1px}.progress{background:#e2e5f3;height:7px;border-radius:9px;overflow:hidden;margin:12px 0 24px}.progress i{display:block;background:var(--accent);height:100%;border-radius:9px}.q{font-size:clamp(19px,3vw,23px);line-height:1.45;letter-spacing:-.35px;margin:8px 0 20px;overflow-wrap:anywhere}.opt{padding:13px 15px;margin:10px 0;min-height:60px;width:100%;font-size:17px;line-height:1.45;overflow-wrap:anywhere}.badge{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#f0f2f9;color:#515e78;font-size:14px;flex-shrink:0;font-weight:650}.opt.chosen{background:#eeefff;border-color:#646ae1}.opt.chosen .badge{color:white;background:var(--accent)}.opt.yes,.answer.yes{background:#e7f8f2;border-color:#7fd2b2;color:#10563f}.opt.no,.answer.no{background:#fff0f2;border-color:#f0acb4;color:#942634}.yes .badge{background:#147653;color:white}.no .badge{background:var(--bad);color:white}.yesText{color:var(--green)}.noText{color:var(--bad)}.explain{margin:18px 0 4px;line-height:1.5}.explain p{margin-top:6px;overflow-wrap:anywhere}.explain small{display:block;margin-top:8px}.dock{position:sticky;bottom:0;padding:12px 0 max(12px,env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 15%)}.next{width:100%;font-size:16px;min-height:51px}.next:disabled{background:#dde1ef;color:#747f9b}.result{text-align:center;padding:32px 18px}.ring{margin:0 auto 20px;width:145px;height:145px;background:conic-gradient(var(--accent) var(--pct),#e8ebfa 0);border-radius:50%;display:grid;place-items:center}.ring b{width:125px;height:125px;display:grid;place-items:center;background:white;border-radius:50%;font-size:32px;letter-spacing:-1px}.result p{margin-top:8px}.stat{margin:10px 0;width:100%;flex-wrap:wrap}.stat .value{font-size:22px;letter-spacing:-.6px}.mode{margin:10px 0;padding:17px}.answer{margin-top:9px;padding:12px 14px;overflow-wrap:anywhere}.answer small{color:inherit;display:block;margin-bottom:3px}.warn{color:var(--bad);margin-top:22px}.footer{margin-top:24px;text-align:center;color:var(--sub);font-size:13px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#failure{color:var(--bad);font-size:14px;text-align:center}#failure:empty{display:none}
+@media (hover:hover){.btn:not(.solid):hover,.tile:hover,.topic:hover,.mode:hover,button.stat:hover,.opt:not(:disabled):hover{background:#f3f4ff;border-color:#acb1f1}.solid:hover,.next:not(:disabled):hover{background:#3339ac}}
+@media(max-width:680px){main{padding:calc(16px + env(safe-area-inset-top)) 16px 27px}nav{margin-bottom:21px}.hero{padding:21px;border-radius:20px}.hero .art{width:48%;right:-7%;opacity:.85}.hero p{max-width:65%;font-size:14px}.hero h2{font-size:26px}.tiles{gap:8px;margin-top:10px;margin-bottom:22px}.tile{flex-direction:column;align-items:flex-start;padding:12px;gap:9px;font-size:14px}.tile .icon{width:36px;height:36px;border-radius:11px}.tile small{font-size:12px}.grid{grid-template-columns:1fr;gap:9px}.topic{min-height:68px;padding:12px 14px}.paper{padding:17px}.opt{font-size:16px;padding:12px;gap:10px;min-height:55px}.section{margin-top:22px}.search input{width:108px;font-size:16px}.heading p{font-size:14px}.heading h1{max-width:470px}.btn{font-size:14px;padding:10px 12px}.hero .btn{padding:11px 14px}.q{margin-bottom:15px}.progress{margin-bottom:19px}.stat{gap:8px}.resume{flex-wrap:wrap}.twocol{gap:8px}.brand{font-size:18px}.badge{width:30px;height:30px}.tile small{line-height:1.3}}
+@media(max-width:375px){.hero .art{opacity:.42}.tile{font-size:13px;padding:10px 8px}.section h2{font-size:18px}.hero p{max-width:75%}.hero h2{font-size:24px}.btn{padding:9px}.stat .value{font-size:18px}.search{padding:8px}.search input{width:90px}}
+</style></head>
+<body><div id="failure" role="alert"></div><main id="app"><p>Загружаем вопросы…</p></main>
+<script>
+"use strict";
+const embedded=/*DATA*/null;
+const app=document.querySelector('#app'),warn=document.querySelector('#failure');
+const paths={
+ logo:'<path d="M5 5l7 7-7 7M19 5l-7 7 7 7M5 5v14M19 5v14"/><g fill="currentColor"><circle cx="5" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="12" cy="12" r="2"/></g>',
+ stats:'<path d="M5 19v-7m7 7V5m7 14V9" stroke-width="2.8"/>',
+ arrow:'<path d="M4 12h16m-7-7 7 7-7 7"/>',back:'<path d="M20 12H4m7-7-7 7 7 7"/>',
+ right:'<path d="m9 6 6 6-6 6"/>',find:'<circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/>',
+ mixed:'<path d="M3 6h2c5 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2q2 0 5-4m4-5q2-3 4-3h3m-3-3 3 3-3 3"/>',
+ calc:'<path d="M18 5q-5-3-6 2l-3 11q-1 4-5 2m3-10h9m-3 5 6 6m-6 0 6-6"/>',
+ redo:'<path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/>',
+ book:'<path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>',
+ ok:'<path d="m5 12 5 5L20 7"/>',bad:'<path d="m6 6 12 12M6 18 18 6"/>'
+};
+const ico=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">'+paths[k]+'</svg>';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const letters='АБВГДЕЖЗ',size=20;
+let bank=[],titles=[],names=[],store,key,screen='home',reviewMode,viewTab,filterErrors=false,selected=-1,topicQuery='';
+function fresh(){return {n:0,errors:[],stats:{},active:null}}
+function save(){try{localStorage.setItem(key,JSON.stringify(store))}catch{warn.textContent='Хранилище недоступно. После закрытия результаты могут пропасть.'}}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function show(html,narrow=true,top=true){app.className=narrow?'narrow':'';app.innerHTML=html;if(top)scrollTo(0,0)}
+function nav(back='home',label='В меню'){return '<nav><button class="btn ghost" data-a="'+back+'">'+ico('back')+label+'</button><button class="brand" data-a="home"><span class="logo">'+ico('logo')+'</span> НСиГО</button></nav>'}
+function title(t,desc=''){return '<div class="heading"><h1>'+esc(t)+'</h1><p class="sub">'+esc(desc)+'</p></div>'}
+function btn(a,t,cls='btn'){return '<button class="'+cls+'" data-a="'+a+'">'+t+'</button>'}
+function deck(m){
+ const ids=bank.map((_,i)=>i);
+ if(m===4)return [...store.errors];
+ if(m>=5)return ids.filter(i=>bank[i].topic===titles[m-5]);
+ return ids.filter(i=>m===2?bank[i].kind!=='Теория':m===3?bank[i].kind==='Теория':true)
+}
+function artwork(){
+ let s='<svg class="art" viewBox="0 0 370 230" aria-hidden="true" preserveAspectRatio="xMidYMid slice">';
+ const pts=[3,5,6,4,2].map((n,l)=>Array.from({length:n},(_,i)=>[34+70*l,113+(i-(n-1)/2)*38]));
+ pts.slice(1).forEach((col,j)=>col.forEach(([x,y])=>pts[j].forEach(([a,b])=>{s+='<path d="M'+a+' '+b+'L'+x+' '+y+'" stroke="#bfcaff" stroke-opacity=".34" fill="none"/>'})));
+ s+='<path d="M34 151L104 75 174 132 244 94 314 132" fill="none" stroke="#9bffe9" stroke-width="2.6"/>';
+ pts.forEach((col,j)=>col.forEach(([x,y],i)=>{let hit=i===[2,1,3,1,1][j];s+='<circle cx="'+x+'" cy="'+y+'" r="'+(hit?11:7)+'" fill="'+(hit?'#8ef6e1':'#d0d6ff')+'" stroke="#ffffff" stroke-opacity=".2" stroke-width="5"/>'}));
+ return s+'</svg>'
+}
+function home(){
+ screen='home';selected=-1;const a=store.active;
+ const resume=a?'<div class="resume row"><div><b>'+esc(names[a.mode])+'</b><small>Дано ответов — '+a.picks.length+' из '+a.ids.length+'</small></div>'+btn('resume','Продолжить','btn solid')+'</div>':'';
+ let tiles=[[1,'mixed','Вся база','Вперемешку',''],[2,'calc','Формулы','И расчёты','teal'],[4,'redo','Ошибки','На повтор · '+store.errors.length,'amber']].map(([m,k,t,p,c])=>btn('go'+m,'<span class="icon '+c+'">'+ico(k)+'</span><span>'+t+'<small>'+p+'</small></span>','tile')).join('');
+ show('<nav><div class="brand"><span class="logo">'+ico('logo')+'</span>НСиГО</div>'+btn('stats',ico('stats')+'Статистика')+'</nav>'+
+ title('Нейронные сети и глубокое обучение','Темы · '+titles.length+'   /   Вопросы · '+bank.length)+resume+
+ '<section class="hero">'+artwork()+'<span class="tag">Пробный экзамен</span><h2>20 вопросов</h2><p>Случайная выборка из всех тем.<br>Разбор после завершения.</p>'+btn('go0','Начать экзамен '+ico('arrow'))+'</section>'+
+ '<div class="tiles">'+tiles+'</div>'+
+ '<div class="row section"><h2>Темы курса</h2><label class="search">'+ico('find')+'<input type="search" aria-label="Поиск по темам" placeholder="Поиск тем" id="search" value="'+esc(topicQuery)+'"></label></div>'+
+ '<div class="grid">'+titles.map((t,i)=>{
+ let m=5+i,d=store.stats[m];
+ return btn('go'+m,'<span class="number">'+String(i+1).padStart(2,'0')+'</span><span>'+esc(t)+'<small>Вопросов · '+deck(m).length+(d?'  /  Лучший · '+pct(d.best)+' %':'')+'</small></span><span class="end">'+ico('right')+'</span>','topic')
+ }).join('')+'</div><p id="empty" class="sub" hidden>Совпадений нет. Попробуй другое название.</p><div class="section">'+btn('go3',ico('book')+' Только теория · '+deck(3).length,'btn tint')+'</div><p class="footer">Прогресс сохраняется в этом браузере на устройстве.</p>',false);
+ let search=document.getElementById('search');
+ search.oninput=()=>{topicQuery=search.value;let any=false;document.querySelectorAll('.topic').forEach((el,i)=>{el.hidden=!titles[i].toLowerCase().includes(topicQuery.trim().toLowerCase());any ||= !el.hidden});document.getElementById('empty').hidden=any};search.oninput()
+}
+function start(mode,force=false){
+ let ids=deck(mode);
+ if(!ids.length||mode===0&&ids.length<size){
+  show(nav()+title(mode===4?'Ошибок пока нет':'Недостаточно вопросов',mode===4?'После неправильного ответа вопрос появится здесь.':'Попробуй другой режим.')+btn('home','В меню','next'));return
+ }
+ if(store.active&&!force){
+  show(nav()+title('Начать заново?','Старая незавершённая попытка будет заменена. Завершённые результаты сохранятся.')+btn('new'+mode,'Начать новую попытку','next')+'<br>'+btn('resume','Продолжить прежнюю'));return
+ }
+ ids=shuffle(ids);if(!mode)ids=ids.slice(0,size);
+ store.active={mode,ids,picks:[],right:0,start:Date.now()};advance()
+}
+function advance(){
+ const s=store.active;if(!s)return home();
+ selected=-1;
+ if(s.picks.length===s.ids.length)return finish(s);
+ s.order=shuffle(bank[s.ids[s.picks.length]].options.map((_,i)=>i));save();question()
+}
+function explanation(q){return '<div class="explain">'+(q.explanation?'<p>'+esc(q.explanation)+'</p>':'')+'<small>'+esc(q.source)+'</small></div>'}
+function question(stay=false){
+ const s=store.active;if(!s)return home();screen='quiz';
+ const locked=s.locked===true,idx=s.picks.length-Number(locked),q=bank[s.ids[idx]],pick=locked?s.picks[idx]:selected;
+ const opts=s.order.map((v,j)=>{
+ let cls=locked?(q.answer===v+1?'yes':v===pick?'no':''):v===pick?'chosen':'';
+ return '<button class="opt '+cls+'" '+(locked?'disabled':'')+' data-a="pick'+v+'" aria-pressed="'+(v===pick)+'"><span class="badge">'+(cls==='yes'?ico('ok'):cls==='no'?ico('bad'):letters[j])+'</span><span>'+esc(q.options[v])+'</span></button>'
+ }).join('');
+ const hint=locked?'<div aria-live="polite">'+(pick+1===q.answer?'<b class="yesText">Верно</b>':'<b class="noText">Неверно. Правильный вариант отмечен галочкой.</b>')+explanation(q)+'</div>':'';
+ const last=idx===s.ids.length-1;
+ const action=locked?'next':'answer', label=locked||!s.mode?(last?'Результат':'Далее'):'Проверить';
+ show(nav('home','В меню')+'<div class="row"><b class="mono">Вопрос '+(idx+1)+' из '+s.ids.length+'</b><small>'+esc(q.kind)+'</small></div><div class="progress"><i style="width:'+100*s.picks.length/s.ids.length+'%"></i></div><div class="eyebrow">'+esc(s.mode?q.topic:'Пробный экзамен')+'</div><h2 class="q">'+esc(q.question)+'</h2>'+opts+hint+'<div class="dock"><button data-a="'+action+'" class="next" '+(!locked&&selected===-1?'disabled':'')+'>'+label+ico('arrow')+'</button></div>',true,!stay);
+ if(locked&&stay)document.querySelector('.dock').scrollIntoView({block:'end'})
+}
+function answer(){
+ const s=store.active;
+ if(!s||s.locked||selected<0)return;
+ const i=s.ids[s.picks.length],ok=selected===bank[i].answer-1;
+ s.picks.push(selected);s.right+=Number(ok);
+ if(ok)store.errors=store.errors.filter(x=>x!==i);else if(!store.errors.includes(i))store.errors.push(i);
+ if(!s.mode)return advance();
+ s.locked=true;save();
+ if(s.picks.length===s.ids.length)return finish(s,true);
+ question(true)
+}
+const pct=r=>Math.round(100*r.right/r.ids.length);
+const date=r=>new Date(r.date).toLocaleString('ru-RU',{dateStyle:'short',timeStyle:'short'});
+function finish(s,feedback=false){
+ screen='result';delete s.order;delete s.locked;s.date=Date.now();
+ const d=store.stats[s.mode]??={n:0,best:s};
+ d.n++;d.last=s;
+ if(s.right*d.best.ids.length>=d.best.right*s.ids.length)d.best=s;
+ store.n++;store.active=null;save();
+ const last=bank[s.ids.at(-1)];
+ show(nav()+title(names[s.mode])+'<div class="paper result"><div class="ring" style="--pct:'+pct(s)+'%"><b>'+pct(s)+' %</b></div><h2>Верно '+s.right+' из '+s.ids.length+'</h2><p class="sub">Лучший результат в этом режиме · '+pct(d.best)+' %</p></div>'+
+ (feedback?'<div class="paper"><h3>Последний вопрос · '+(s.picks.at(-1)===last.answer-1?'верно':'ошибка')+'</h3><p>'+esc(last.options[last.answer-1])+'</p>'+explanation(last)+'</div>':'')+
+ btn('view'+s.mode+'-last','Разобрать ответы '+ico('arrow'),'next')+'<div class="twocol section">'+btn('go'+s.mode,'Ещё раз')+btn('detail'+s.mode,'Статистика')+'</div>')
+}
+function stats(){
+ screen='stats';
+ const cards=Object.entries(store.stats).map(([m,d])=>btn('detail'+m,'<span>'+esc(names[m])+'<small>Попыток · '+d.n+'　 Лучшая · '+pct(d.best)+' %</small></span><span class="end">'+ico('right')+'</span>','mode')).join('');
+ show(nav()+title('Статистика','Завершено попыток — '+store.n+' · Вопросов для повтора — '+store.errors.length)+
+ (cards||'<div class="paper">Заверши первую попытку, и здесь появятся твои результаты.</div>')+
+ (store.n||store.errors.length||store.active?btn('reset','Сбросить прогресс','btn warn'):''))
+}
+function detail(m){
+ screen='detail';const d=store.stats[m];
+ show(nav('stats','Статистика')+title(names[m],'Завершено попыток — '+d.n)+['last','best'].map((k,i)=>{
+ const r=d[k];return btn('view'+m+'-'+k,'<div><h3>'+(i?'Лучшая':'Последняя')+' попытка</h3><small>'+date(r)+'</small></div><div class="row"><b class="value">'+r.right+'/'+r.ids.length+'</b><b class="eyebrow">'+pct(r)+' %</b>'+ico('right')+'</div>','stat')
+ }).join('')+'<p class="note">Открой попытку, чтобы посмотреть свои ответы и разобрать ошибки.</p>'+btn('go'+m,'Ещё раз','next'))
+}
+function review(){
+ screen='review';const r=store.stats[reviewMode][viewTab];
+ const parts=r.ids.map((id,j)=>{
+ const q=bank[id],v=r.picks[j],ok=v===q.answer-1;
+ if(ok&&filterErrors)return '';
+ return '<div class="paper"><div class="eyebrow">'+(j+1)+' · '+esc(q.topic)+'</div><h3 class="q">'+esc(q.question)+'</h3>'+(ok?'':'<div class="answer no"><small>Твой ответ</small>'+esc(q.options[v])+'</div>')+'<div class="answer yes"><small>'+(ok?'Ты ответил верно':'Правильный ответ')+'</small>'+esc(q.options[q.answer-1])+'</div>'+explanation(q)+'</div>'
+ }).join('');
+ show(nav('detail'+reviewMode,'К попыткам')+title(viewTab==='last'?'Последняя попытка':'Лучшая попытка',names[reviewMode]+' · '+date(r))+'<div class="twocol">'+btn('showall','Все · '+r.ids.length,'btn '+(!filterErrors?'solid':''))+btn('onlyerr','Ошибки · '+(r.ids.length-r.right),'btn '+(filterErrors?'solid':''))+'</div>'+(parts||'<div class="paper">Ошибок нет.</div>')+btn('home','В меню','next'))
+}
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-a]');if(!b||b.disabled)return;
+ const a=b.dataset.a,n=Number(a.replace(/^\D+/,''));
+ if(a==='home')home();
+ else if(a==='stats')stats();
+ else if(a.startsWith('go'))start(n);
+ else if(a.startsWith('new'))start(n,true);
+ else if(a==='resume'){selected=-1;question()}
+ else if(a.startsWith('pick')){selected=n;question(true)}
+ else if(a==='answer')answer();
+ else if(a==='next'){store.active.locked=false;advance()}
+ else if(a.startsWith('detail'))detail(n);
+ else if(a.startsWith('view')){[reviewMode,viewTab]=a.slice(4).split('-');filterErrors=false;review()}
+ else if(['showall','onlyerr'].includes(a)){filterErrors=a==='onlyerr';review()}
+ else if(a==='reset')show(nav('stats','Отмена')+title('Сбросить прогресс?','Будут удалены результаты, ошибки и текущая попытка этой версии банка на этом устройстве.')+btn('clear','Удалить прогресс','btn warn'));
+ else if(a==='clear'){store=fresh();save();home()}
+});
+async function init(){
+ try{
+  let data=embedded;
+  if(!data){const r=await fetch('./questions.json',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);data=await r.json()}
+  titles=Object.keys(data);
+  const seen=new Set();
+  for(const topic of titles){
+   if(!Array.isArray(data[topic])||!data[topic].length)throw Error(topic);
+   for(const q of data[topic]){
+    if(typeof q.question!=='string'||seen.has(q.question)||!Array.isArray(q.options)||q.options.length<2||q.options.length>8||new Set(q.options).size!==q.options.length||!Number.isInteger(q.answer)||q.answer<1||q.answer>q.options.length)throw Error('Проверь JSON в теме «'+topic+'»');
+    seen.add(q.question);bank.push({kind:'Теория',...q,topic})
+   }
+  }
+  if(!bank.length)throw Error('Нет вопросов');
+  names=['Экзамен · 20','Вся база','Формулы и расчёты','Теория','Мои ошибки',...titles];
+  let hash=0;for(const c of JSON.stringify(data))hash=(Math.imul(31,hash)+c.codePointAt(0))|0;
+  let tg=window.Telegram?.WebApp;
+  key='nsigo-v1-'+hash+'-'+(tg?.initDataUnsafe?.user?.id??'local');
+  try{store=JSON.parse(localStorage.getItem(key))||fresh()}catch{store=fresh();warn.textContent='Прогресс сохранится только до закрытия страницы.'}
+  home();tg?.ready();tg?.expand()
+ }catch(err){
+  show(title('Не удалось открыть вопросы',location.protocol==='file:'?'Для автономного запуска открой NSiGO-offline.html. Для index.html нужен локальный сервер, см. README.md.':'Проверь questions.json рядом с index.html.')+'<p class="sub">'+esc(err.message)+'</p>')
+ }
+}
+if(!embedded && location.protocol==='https:' && (location.hash+location.search).includes('tgWebApp')){
+ const sdk=document.createElement('script');sdk.src='https://telegram.org/js/telegram-web-app.js';
+ let booted=false;const boot=()=>{if(!booted){booted=true;init()}};
+ sdk.onload=boot;sdk.onerror=boot;document.head.appendChild(sdk);setTimeout(boot,2500)
+}else init()
+</script></body></html>
